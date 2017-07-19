@@ -1,3 +1,5 @@
+[Home](https://github.com/KOREN-Platform/Open-Platform/wiki)
+
 [Platform User Guide](https://github.com/KOREN-Platform/Open-Platform/wiki/Platform-User-Guide)
 
 [IoT-Cloud Application Services Workflow](https://github.com/KOREN-Platform/Open-Platform/wiki/IoT-Cloud-Application-Services-Workflow)
