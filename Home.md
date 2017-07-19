@@ -1,1 +1,1 @@
-Welcome to the Open-Platform wiki!
+## Welcome to the Open-Platform wiki!
