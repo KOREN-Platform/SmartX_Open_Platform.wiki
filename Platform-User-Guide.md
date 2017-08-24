@@ -14,6 +14,6 @@ Type O SD-Access Box는 와이파이 및 유선 연결을 통해 드론, 스마�
 Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---------------|
 | -   | - | - | https://github.com/KOREN-Platform/Open-Platform/tree/master/Platform_User_Guide |
 
