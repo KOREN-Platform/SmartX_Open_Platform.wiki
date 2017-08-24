@@ -9,5 +9,5 @@
 Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---:|
-| -   | - | - | - |
+|:---:|:---:|:---:|:-----------|
+| -   | - | - | - |https://github.com/KOREN-Platform/Open-Platform/tree/master/IoT-Cloud_Application_Services_Workflow|
