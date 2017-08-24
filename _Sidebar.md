@@ -1,4 +1,4 @@
-[Home](https://github.com/KOREN-Platform/Open-Platform/wiki)
+[KOREN SmartX Open-Platform](https://github.com/KOREN-Platform/Open-Platform/wiki)
   
 ----------------------------------
 
