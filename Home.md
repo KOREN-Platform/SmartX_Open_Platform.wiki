@@ -8,7 +8,8 @@
 ----------
   
 ![산업인터넷 확산을 위한 KOREN 오픈플랫폼의 단계별 실증 ](https://github.com/KOREN-Platform/Open-Platform/blob/master/Platform_User_Guide/images/platform.PNG)
-  <산업인터넷 확산을 위한 KOREN 오픈플랫폼의 단계별 실증>
+ |:-:| 
+<산업인터넷 확산을 위한 KOREN 오픈플랫폼의 단계별 실증>
 
 
 
