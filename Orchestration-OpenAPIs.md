@@ -8,5 +8,5 @@ Playground 인프라를 통해 여러 어플리케이션 개발자들에게 인�
 Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---:|
-| -   | - | - | - |
+|:---:|:---:|:---:|:--------------|
+| -   | - | - | https://github.com/KOREN-Platform/Open-Platform/tree/master/Orchestration_OpenAPIs |
