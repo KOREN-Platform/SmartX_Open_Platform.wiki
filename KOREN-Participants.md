@@ -2,7 +2,7 @@
   
 |#|Name|Affilation|Course|Contact (e-Mail)|Developed S/W|
 |:---:|:-----|:--------|:-----|:--------|:---:|
-|1|한정수|GIST|Ph.D.|!jshan@nm.gist.ac.kr|-|
+|1|한정수|GIST|Ph.D.| jshan@nm.gist.ac.kr|-|
 |2|김승룡|GIST|Ph.D.|srkim@nm.gist.ac.kr|-|
 |3|김철원|GIST|M.S.|cwkim@nm.gist.ac.kr|-|
 |4|권진철|GIST|M.S.|jckwon@nm.gist.ac.kr|-|
