@@ -1,11 +1,10 @@
-[KOREN SmartX Open-Platform](https://github.com/KOREN-Platform/Open-Platform/wiki)
+[Platform](https://github.com/KOREN-Platform/Platform/wiki/Platform)
   
 ----------------------------------
 
-[Platform User Guide](https://github.com/KOREN-Platform/Open-Platform/wiki/Platform-User-Guide)
+[Playground Infrastructure & Platform: Operation](https://github.com/KOREN-Platform/Platform/wiki/Playground-Infrastructure-&-Platform:-Operation)
 
-[IoT-Cloud Application Services Workflow](https://github.com/KOREN-Platform/Open-Platform/wiki/IoT-Cloud-Application-Services-Workflow)
+[Orchestration OpenAPIs](https://github.com/KOREN-Platform/Platform/wiki/Orchestration-OpenAPIs)
 
-[Visibility OpenAPIs](https://github.com/KOREN-Platform/Open-Platform/wiki/Visibility-OpenAPIs)
+[Visibility OpenAPIs](https://github.com/KOREN-Platform/Platform/wiki/Visibility-OpenAPIs)
 
-[Orchestration OpenAPIs](https://github.com/KOREN-Platform/Open-Platform/wiki/Orchestration-OpenAPIs)
