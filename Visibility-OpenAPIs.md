@@ -11,8 +11,6 @@
 
 - SmartX Playground Visibility Data의 가시화 UI 개발
 
-Software Solutions
+Related Repository
 ----------------------------
-| No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:--------|
-| -   | - | - | https://github.com/KOREN-Platform/Platform/tree/master/Visibility_OpenAPIs |
+https://github.com/KOREN-Platform/Platform/tree/master/Visibility_OpenAPIs 
