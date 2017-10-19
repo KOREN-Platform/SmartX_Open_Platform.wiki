@@ -10,8 +10,6 @@ IoT-Cloud 대응형 SmartX Playground 인프라의 설계 및 구축
  SDN/Cloud 기반 관제 타워 설계 및 구축
   앞서 각기 다른 멀티 사이트에 분포되어 있는 SmartX Box를 통해 구성된 IoT-Cloud 대응형 SmartX Playground 인프라의 중앙 관제가 가능토록 지원하기 위해, KOREN SmartX 하부 오픈 플랫폼에 SDN/Cloud 기반의 관제 타워를 구축할 계획이다. 관제 타워를 통한 SmartX Playground 인프라의 관제를 위해서는 관제 타워 내부에 SDN/Cloud 제어기의 제어 권한이 부여되어야 한다. 이를 위해 SmartX Playground 인프라에 존재하는 다수의 SDN/Cloud 제어기를 하나의 ID로 관리함으로써 다수의 클라우드 Box를 중앙에서 제어할 수 있도록 지원하는 ID Federation 기능의 개발을 진행한다. ID Federation 기능의 개발을 위해서는 OpenLDAP(Lightweight Directory Access Protocol)와 같은 오픈소스를 활용해 OpenStack 기반의 분산 클라우드의 인증 서비스를 담당하는 Keystone과, ONOS 제어기를 연동하여 관제 타워에서 다수의 SDN/Cloud 환경의 관제를 가능토록 설계한다. 최종적으로 개발된 ID Federation 기능을 적용해 관제 타워 내부에서 SDN/Cloud 제어기 연동 기반의 SmartX 하부 오픈 플랫폼을 통한 SmartX Playground 인프라의 관제가 가능하다.
   
-Software Solutions
+Related Repository
 ----------------------------
-| No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---------------|
-| -   | - | - |https://github.com/KOREN-Platform/Platform/tree/master/Playground_Infra_Platform_Operation|
+https://github.com/KOREN-Platform/Platform/tree/master/Playground_Infra_Platform_Operation
